@@ -1,2 +1,2 @@
-# comp4450_repo_template_1
+# comp4450_sanitation_template
 Project directory template.
