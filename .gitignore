@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+# Raw data and derived datasets
+data/*
+!data/.gitkeep
+# Local MLflow tracking and model registry
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
+# Secrets and environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Editors
+.vscode/
+.idea/
